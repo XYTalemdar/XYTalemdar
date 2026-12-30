@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**XYTalemdar/XYTalemdar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/header.svg" width="100%" alt="Başlık" />
 
-Here are some ideas to get you started:
+<img src="assets/yazi.svg" alt="Yazı animasyonu" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://komarev.com/ghpvc/?username=xytalemdar&color=7dd3fc&style=for-the-badge&label=ZIYARET" alt="Ziyaretçi sayacı" />
+
+</div>
+
+---
+
+## <img src="assets/ikon-user.svg" width="24" alt="" /> Hakkımda
+
+<img src="assets/ikon-target.svg" width="16" alt="" /> Şu an üzerinde çalıştığım: ****<br />
+<img src="assets/ikon-book-open.svg" width="16" alt="" /> Öğrendiğim: **TEKNOLOJİ**<br />
+<img src="assets/ikon-message-circle.svg" width="16" alt="" /> Bana şunları sorabilirsin: ****<br />
+<img src="assets/ikon-zap.svg" width="16" alt="" /> Eğlenceli bilgi: ****<br />
+
+## <img src="assets/ikon-code.svg" width="24" alt="" /> Teknolojiler
+
+<div align="center">
+  <img src="assets/teknolojiler.svg" alt="Teknoloji ikonları" />
+</div>
+
+## <img src="assets/ikon-chart-column.svg" width="24" alt="" /> GitHub İstatistikleri
+
+<div align="center">
+  <img src="assets/seri.svg" alt="Seri istatistiği" />
+  <br />
+  <img src="assets/aktivite.svg" width="100%" alt="Aktivite grafiği" />
+</div>
+
+## <img src="assets/ikon-mail.svg" width="24" alt="" /> Bana Ulaş
+
+<div align="center">
+
+[![LinkedIn](assets/buton-linkedin.svg)](https://linkedin.com/in/xytalemdar)
+[![Instagram](assets/buton-instagram.svg)](https://instagram.com/xytalemdar)
+[![Mail](assets/buton-gmail.svg)](mailto:xytalemdar@proton.me)
+
+</div>
+
+<img src="assets/footer.svg" width="100%" alt="Alt dalga" />
