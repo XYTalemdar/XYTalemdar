@@ -37,6 +37,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7DD3FC?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/xytalemdar)
 [![Instagram](https://img.shields.io/badge/Instagram-7DD3FC?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/xytalemdar)
+[![Discord](https://img.shields.io/badge/Discord-7DD3FC?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1053028314173931611)
 [![Mail](https://img.shields.io/badge/Email-7DD3FC?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xytalemdar@proton.me)
 
 </div>
